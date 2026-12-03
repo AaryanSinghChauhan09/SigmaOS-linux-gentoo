@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-linux-gentoo — Portage Engine, USE Flag Resolution & Ebuild Compiler Subsystem
 //!
 //! Principles:
