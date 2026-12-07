@@ -247,8 +247,14 @@ mod tests {
         let result = supervisor.initialize();
 
         // Assert
-        assert!(result.is_ok(), "initialization should succeed with valid config");
-        assert!(supervisor.is_healthy(), "component should report healthy state after init");
+        assert!(
+            result.is_ok(),
+            "initialization should succeed with valid config"
+        );
+        assert!(
+            supervisor.is_healthy(),
+            "component should report healthy state after init"
+        );
     }
 
     #[test]
@@ -265,8 +271,14 @@ mod tests {
         let result = supervisor.initialize();
 
         // Assert
-        assert!(result.is_err(), "disabled component should reject initialization");
-        assert!(!supervisor.is_healthy(), "disabled component must not be marked healthy");
+        assert!(
+            result.is_err(),
+            "disabled component should reject initialization"
+        );
+        assert!(
+            !supervisor.is_healthy(),
+            "disabled component must not be marked healthy"
+        );
     }
 
     #[test]
@@ -292,7 +304,11 @@ mod tests {
             slot: "0".to_string(),
             description: "Dynamic tiling Wayland compositor".to_string(),
             homepage: "https://sigmaos.org".to_string(),
-            iuse: vec!["wayland".to_string(), "vulkan".to_string(), "kde".to_string()],
+            iuse: vec![
+                "wayland".to_string(),
+                "vulkan".to_string(),
+                "kde".to_string(),
+            ],
             dependencies: vec![
                 EbuildDependency {
                     package: "dev-libs/wayland".to_string(),
