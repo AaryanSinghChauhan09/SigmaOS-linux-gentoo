@@ -12,12 +12,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-linux-gentoo.git
-- **Unpushed commits:** 7
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
@@ -33,6 +33,9 @@ Inspired by: Debian gentoo
   conventions where applicable — maintainer-script ordering
   (preinst/postinst/prerm/postrm), conffile handling,
   menu/doc registration, and clean upgrade/downgrade paths.
+- Debian kernel packaging: follow `linux-image-*`
+  conventions — abi tracker naming, `/boot` layout,
+  initramfs hook integration, and changelog ABI bumps.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
