@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-gentoo-maintenance
-description: Maintain SigmaOS-linux-gentoo (system): SigmaOS component SigmaOS-linux-gentoo
+description: "Maintain SigmaOS-linux-gentoo (system): SigmaOS component SigmaOS-linux-gentoo"
 ---
 
 # SigmaOS-linux-gentoo Maintenance & Parity Skill
