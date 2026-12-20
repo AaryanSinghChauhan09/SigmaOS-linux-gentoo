@@ -1,6 +1,6 @@
 # SigmaOS-linux-gentoo
 
-SigmaOS component SigmaOS-linux-gentoo
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
