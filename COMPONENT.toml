@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-linux-gentoo"
-description = "SigmaOS component SigmaOS-linux-gentoo"
+description = "Linux distribution persona for SigmaOS"
 version = "0.1.0"
 tier = 3
 
