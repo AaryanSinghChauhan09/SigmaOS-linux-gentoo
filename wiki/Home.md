@@ -4,7 +4,7 @@ Linux distribution persona for SigmaOS.
 
 ## Overview
 
-`SigmaOS-linux-gentoo` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-linux-gentoo` — Linux distribution persona for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
