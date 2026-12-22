@@ -3,7 +3,7 @@ name = "sigmaos_linux_gentoo"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS linux-gentoo component"
+description = "Linux distribution persona for SigmaOS"
 
 [lib]
 name = "sigmaos_linux_gentoo"
