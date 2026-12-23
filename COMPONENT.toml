@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-linux-gentoo"
 description = "Linux distribution persona for SigmaOS"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 3
 
