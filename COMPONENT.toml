@@ -13,4 +13,4 @@ provides = ["sigmaos-linux-gentoo"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
